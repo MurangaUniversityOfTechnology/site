@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Space_Grotesk, JetBrains_Mono } from "next/font/google";
 import { Nav } from "@/components/Nav";
+import { SiteFooter } from "@/components/SiteFooter";
 import { MobileNav } from "@/components/MobileNav";
 import { AnnouncementCard } from "@/components/AnnouncementCard";
 import { HalloweenDecor } from "@/components/HalloweenDecor";
@@ -62,6 +63,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           <ConfirmProvider>
             <Nav />
             {children}
+            <SiteFooter />
             <MobileNav />
             <AnnouncementCard />
             <HalloweenDecor />
