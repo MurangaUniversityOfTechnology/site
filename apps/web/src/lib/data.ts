@@ -376,7 +376,7 @@ export type TeamMember = { name: string; role: string; meta: string; image?: str
 export const leadership: TeamMember[] = [
   { name: "Dr. John Ndia", role: "Club Patron", meta: "Dean, School of Computing & IT", image: "/images/J.Ndia.webp" },
   { name: "Dr. Jane Njuki", role: "Head of Innovations", meta: "SCIT", image: "/images/JNjuki.webp" },
-  { name: "John Kagunda", role: "Chairperson", meta: "Reg. No. SC212/3223/2023", image: "/images/JKagunda.png" },
+  { name: "John Kagunda", role: "Chairperson", meta: "SCIT", image: "/images/JKagunda.png" },
 ];
 
 export const joinSteps = [
